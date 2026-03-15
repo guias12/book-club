@@ -51,7 +51,7 @@
     "year": 2019,
     "cover": "https://covers.openlibrary.org/b/title/Torto%20Arado-L.jpg",
     "description": "Romance ambientado no sertão da Bahia que aborda ancestralidade, trabalho e desigualdade social.",
-    "recommendedBy": "Clube"
+    "recommendedBy": "Rafaela"
   },
   {
     "id": "a-cachorra",
@@ -123,7 +123,7 @@
     "year": 2000,
     "cover": "https://m.media-amazon.com/images/I/41GMERqg52L._SX342_SY445_ML2_.jpg",
     "description": "Reflexão sobre o amor em suas diversas formas e seu papel na construção de uma sociedade mais justa.",
-    "recommendedBy": "Guilherme Novais"
+    "recommendedBy": "Gabriele"
   },
   {
     "id": "a-morte-de-ivan-ilitch",
@@ -133,14 +133,5 @@
     "cover": "https://m.media-amazon.com/images/I/51VP8XyWQrL._SY445_SX342_ML2_.jpg",
     "description": "Novela clássica sobre a vida de um juiz que, diante da morte, passa a refletir sobre o sentido da existência.",
     "recommendedBy": "José"
-  },
-  {
-    "id": "clean-code",
-    "title": "Clean Code",
-    "author": "Robert C. Martin",
-    "year": 2008,
-    "cover": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg",
-    "description": "Lorem ipsum dolor sit amet",
-    "recommendedBy": "Professor de Eng Software"
   }
 ]
