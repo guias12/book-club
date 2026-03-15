@@ -1,0 +1,146 @@
+[
+   {
+    "id": "flores-para-algernon",
+    "title": "Flores para Algernon",
+    "author": "Daniel Keyes",
+    "year": 1966,
+    "cover": "https://covers.openlibrary.org/b/title/Flowers%20for%20Algernon-L.jpg",
+    "description": "História emocionante de Charlie Gordon, um homem com deficiência intelectual que passa por um experimento para aumentar sua inteligência.",
+    "recommendedBy": "Isabelle"
+  },
+  {
+    "id": "pessoas-normais",
+    "title": "Pessoas Normais",
+    "author": "Sally Rooney",
+    "year": 2018,
+    "cover": "https://covers.openlibrary.org/b/title/Normal%20People-L.jpg",
+    "description": "Romance contemporâneo sobre a complexa relação entre dois jovens irlandeses.",
+    "recommendedBy": "Guilherme Novais"
+  },
+  {
+    "id": "sonhos-em-tempos-de-guerra",
+    "title": "Sonhos em Tempos de Guerra",
+    "author": "Ngũgĩ wa Thiong’o",
+    "year": 2010,
+    "cover": "https://covers.openlibrary.org/b/title/Dreams%20in%20a%20Time%20of%20War-L.jpg",
+    "description": "Memórias da infância do autor no Quênia durante o período colonial britânico.",
+    "recommendedBy": "Guilherme Assis"
+  },
+  {
+    "id": "objetos-cortantes",
+    "title": "Objetos Cortantes",
+    "author": "Gillian Flynn",
+    "year": 2006,
+    "cover": "https://covers.openlibrary.org/b/title/Sharp%20Objects-L.jpg",
+    "description": "Thriller psicológico sobre uma jornalista que retorna à sua cidade natal para investigar assassinatos.",
+    "recommendedBy": "Gabriele"
+  },
+  {
+    "id": "gotico-nordestino",
+    "title": "Gótico Nordestino",
+    "author": "Cristiano Aguiar",
+    "year": 2022,
+    "cover": "https://m.media-amazon.com/images/I/41IdRI-KdKL._SY445_SX342_ML2_.jpg",
+    "description": "Coletânea de contos que mistura horror e elementos culturais do Nordeste brasileiro.",
+    "recommendedBy": "Guilherme Assis"
+  },
+  {
+    "id": "torto-arado",
+    "title": "Torto Arado",
+    "author": "Itamar Vieira Junior",
+    "year": 2019,
+    "cover": "https://covers.openlibrary.org/b/title/Torto%20Arado-L.jpg",
+    "description": "Romance ambientado no sertão da Bahia que aborda ancestralidade, trabalho e desigualdade social.",
+    "recommendedBy": "Clube"
+  },
+  {
+    "id": "a-cachorra",
+    "title": "A Cachorra",
+    "author": "Pilar Quintana",
+    "year": 2017,
+    "cover": "https://m.media-amazon.com/images/I/41QJW76xx0L._SY445_SX342_ML2_.jpg",
+    "description": "Narrativa intensa sobre maternidade, frustração e desejo ambientada na costa do Pacífico colombiano.",
+    "recommendedBy": "Rafaela"
+  },
+  {
+    "id": "a-curva-do-sonho",
+    "title": "A Curva do Sonho",
+    "author": "Ursula K. Le Guin",
+    "year": 1971,
+    "cover": "https://covers.openlibrary.org/b/title/The%20Lathe%20of%20Heaven-L.jpg",
+    "description": "Romance de ficção científica sobre um homem cujos sonhos alteram a realidade.",
+    "recommendedBy": "Guilherme Assis"
+  },
+  {
+    "id": "amendoas",
+    "title": "Amêndoas",
+    "author": "Won-Pyung Sohn",
+    "year": 2017,
+    "cover": "https://m.media-amazon.com/images/I/81a7PuUDrTL._SY466_.jpg",
+    "description": "História de um jovem que possui uma condição neurológica que o impede de sentir emoções.",
+    "recommendedBy": "Gabriele"
+  },
+  {
+    "id": "dom-casmurro",
+    "title": "Dom Casmurro",
+    "author": "Machado de Assis",
+    "year": 1899,
+    "cover": "https://covers.openlibrary.org/b/title/Dom%20Casmurro-L.jpg",
+    "description": "Clássico da literatura brasileira que narra as memórias de Bentinho e sua relação com Capitu.",
+    "recommendedBy": "Mariana"
+  },
+  {
+    "id": "prisioneiras",
+    "title": "Prisioneiras",
+    "author": "Drauzio Varella",
+    "year": 2017,
+    "cover": "https://covers.openlibrary.org/b/title/Prisioneiras-L.jpg",
+    "description": "Relatos sobre a vida de mulheres no sistema prisional brasileiro.",
+    "recommendedBy": "José"
+  },
+  {
+    "id": "alta-fidelidade",
+    "title": "Alta Fidelidade",
+    "author": "Nick Hornby",
+    "year": 1995,
+    "cover": "https://covers.openlibrary.org/b/title/High%20Fidelity-L.jpg",
+    "description": "Comédia romântica sobre um dono de loja de discos obcecado por listas e relacionamentos fracassados.",
+    "recommendedBy": "Guilherme Novais"
+  },
+  {
+    "id": "arte-queer-do-fracasso",
+    "title": "A Arte Queer do Fracasso",
+    "author": "Jack Halberstam",
+    "year": 2011,
+    "cover": "https://covers.openlibrary.org/b/title/The%20Queer%20Art%20of%20Failure-L.jpg",
+    "description": "Obra que questiona ideias tradicionais de sucesso e propõe o fracasso como forma de resistência cultural.",
+    "recommendedBy": "Guilherme Novais"
+  },
+  {
+    "id": "tudo-sobre-o-amor",
+    "title": "Tudo Sobre o Amor",
+    "author": "bell hooks",
+    "year": 2000,
+    "cover": "https://m.media-amazon.com/images/I/41GMERqg52L._SX342_SY445_ML2_.jpg",
+    "description": "Reflexão sobre o amor em suas diversas formas e seu papel na construção de uma sociedade mais justa.",
+    "recommendedBy": "Guilherme Novais"
+  },
+  {
+    "id": "a-morte-de-ivan-ilitch",
+    "title": "A Morte de Ivan Ilitch",
+    "author": "Liev Tolstói",
+    "year": 1886,
+    "cover": "https://m.media-amazon.com/images/I/51VP8XyWQrL._SY445_SX342_ML2_.jpg",
+    "description": "Novela clássica sobre a vida de um juiz que, diante da morte, passa a refletir sobre o sentido da existência.",
+    "recommendedBy": "José"
+  },
+  {
+    "id": "clean-code",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "year": 2008,
+    "cover": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg",
+    "description": "Lorem ipsum dolor sit amet",
+    "recommendedBy": "Professor de Eng Software"
+  }
+]
