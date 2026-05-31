@@ -1,5 +1,23 @@
 [
    {
+     "id": "noites-brancas",
+     "title": "Noites Brancas",
+     "author": "Fiódor Dostoiévski",
+     "year": 1848,
+     "cover": "https://m.media-amazon.com/images/I/51abtTuOi8L._SY445_SX342_ML2_.jpg",
+     "description": "Novela clássica sobre um jovem sonhador solitário que vive um breve e intenso romance durante quatro noites em São Petersburgo, explorando temas como amor, esperança e desilusão.",
+     "recommendedBy": "Mariana"
+   },
+   {
+     "id": "a-hora-da-estrela",
+     "title": "A Hora da Estrela",
+     "author": "Clarice Lispector",
+     "year": 1977,
+     "cover": "https://covers.openlibrary.org/b/title/A%20Hora%20da%20Estrela-L.jpg",
+     "description": "Último romance de Clarice Lispector, acompanha a trajetória de Macabéa, uma jovem nordestina que vive no Rio de Janeiro, em uma narrativa marcada por reflexões sobre identidade, exclusão e destino.",
+     "recommendedBy": "Mariana"
+   },
+   {
      "id": "peso-do-passaro-morto",
      "title": "Peso do pássaro morto",
      "author": "Aline Bei",
